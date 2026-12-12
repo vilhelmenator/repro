@@ -2,7 +2,7 @@
 
 Code that gives the same bits for the same input on every compiler and
 platform. Today: the floating-point rules, and the maths functions `sin`,
-`cos`, `tan`, `acos`, `atan`, `exp`, `log`, `pow`, `atan2` in double and
+`cos`, `tan`, `acos`, `asin`, `atan`, `exp`, `log`, `pow`, `atan2` in double and
 float. A C99 static library that needs only the C library.
 
 ## Contents

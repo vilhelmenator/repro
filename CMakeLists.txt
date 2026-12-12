@@ -6,7 +6,7 @@ project(repro LANGUAGES C)
 # e_rem_pio2.c is not here: s_sin.c, s_cos.c and s_tan.c include it.
 set(REPRO_SRC
     repro_math.c
-    fdlibm/e_acos.c fdlibm/e_atan2.c fdlibm/e_exp.c fdlibm/e_log.c fdlibm/e_pow.c
+    fdlibm/e_acos.c fdlibm/e_asin.c fdlibm/e_atan2.c fdlibm/e_exp.c fdlibm/e_log.c fdlibm/e_pow.c
     fdlibm/k_cos.c fdlibm/k_rem_pio2.c fdlibm/k_sin.c fdlibm/k_tan.c
     fdlibm/s_atan.c fdlibm/s_cos.c fdlibm/s_sin.c fdlibm/s_tan.c)
 

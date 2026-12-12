@@ -1,6 +1,6 @@
 # fdlibm (from FreeBSD msun)
 
-The maths functions of repro: `sin`, `cos`, `tan`, `acos`, `atan`, `exp`,
+The maths functions of repro: `sin`, `cos`, `tan`, `acos`, `asin`, `atan`, `exp`,
 `log`, `pow`, `atan2` in IEEE double arithmetic only. The system's versions differ
 between platforms in the last bits; these give the same bits everywhere, with
 an error under 1 ulp.
@@ -26,4 +26,4 @@ maths library is not replaced. `e_rem_pio2.c` is not compiled on its own:
 | `e_rem_pio2.c`, `k_rem_pio2.c` | argument reduction by pi/2 |
 | `e_exp.c`, `e_log.c`, `e_pow.c` | exp, log, pow |
 | `s_atan.c`, `e_atan2.c` | atan, atan2 |
-| `e_acos.c` | acos |
+| `e_acos.c`, `e_asin.c` | acos, asin |

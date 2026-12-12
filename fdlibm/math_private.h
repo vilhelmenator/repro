@@ -31,6 +31,7 @@
 #define cos repro_cos
 #define tan repro_tan
 #define acos repro_acos
+#define asin repro_asin
 #define atan repro_atan
 #define exp repro_exp
 #define log repro_log

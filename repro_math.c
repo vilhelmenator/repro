@@ -6,6 +6,7 @@ float repro_sinf(float x) { return (float)repro_sin(x); }
 float repro_cosf(float x) { return (float)repro_cos(x); }
 float repro_tanf(float x) { return (float)repro_tan(x); }
 float repro_acosf(float x) { return (float)repro_acos(x); }
+float repro_asinf(float x) { return (float)repro_asin(x); }
 float repro_atanf(float x) { return (float)repro_atan(x); }
 float repro_expf(float x) { return (float)repro_exp(x); }
 float repro_logf(float x) { return (float)repro_log(x); }
